@@ -1,135 +1,49 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="vi">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>English 10 • Units 3–5</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English 10 | Units 3–5</title>
 <style>
-:root{--ink:#18324b;--muted:#647b8d;--blue:#4f91c7;--mint:#79c9b5;--yellow:#f6d77a;--paper:#f5f9fc;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
-.deck{height:100dvh;display:flex;flex-direction:column}.top{height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid #dce8ef;background:#ffffffd9;backdrop-filter:blur(12px);z-index:2}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--blue)}.top small{color:var(--muted)}
-.progress{height:4px;background:#e2edf3}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--mint));transition:width .45s}
-.stage{position:relative;flex:1;overflow:hidden}.slide{position:absolute;inset:0;padding:clamp(26px,6vw,82px) clamp(24px,9vw,130px);display:none;overflow:auto;animation:enter .55s cubic-bezier(.2,.8,.2,1)}.slide.active{display:flex;flex-direction:column;justify-content:center}
-@keyframes enter{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
-.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:800;color:#4288b9;margin-bottom:16px}h1{font-size:clamp(2.7rem,7vw,6.8rem);line-height:.98;letter-spacing:-.065em;margin:0 0 24px}h2{font-size:clamp(2rem,4.5vw,4.2rem);line-height:1.04;letter-spacing:-.045em;margin:0 0 22px}h3{margin:0 0 10px;font-size:1.2rem}.lead{font-size:clamp(1.05rem,2vw,1.4rem);line-height:1.65;color:var(--muted);max-width:760px}.accent{color:#438fbd}.hero-mark{display:inline-block;background:var(--yellow);border-radius:18px;padding:5px 15px;transform:rotate(-2deg)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.card{background:white;border:1px solid #e0ebf1;border-radius:22px;padding:24px;box-shadow:0 12px 34px #254c6810}.card p{color:var(--muted);line-height:1.55;margin-bottom:0}.number{font-size:.75rem;color:#6b9bb8;font-weight:900;letter-spacing:.12em;margin-bottom:18px}.tag{display:inline-block;border-radius:99px;padding:7px 12px;background:#e9f4fa;color:#387da8;font-size:.78rem;font-weight:800;margin:4px 5px 4px 0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.panel{background:#fff;border:1px solid #e0ebf1;border-radius:24px;padding:clamp(20px,3vw,34px)}.panel.blue{background:#eaf4fa}.panel.mint{background:#eaf7f3}.example{font-size:1.1rem;line-height:1.7;background:#f5f9fb;padding:16px 18px;border-radius:14px;margin-top:14px}.answer{color:#277e69;font-weight:800}.muted{color:var(--muted)}ul{line-height:1.9;padding-left:1.2em}.controls{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:#fff;border-top:1px solid #e2edf3}.btn{border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:800;cursor:pointer;background:var(--ink);color:white;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 7px 16px #18324b25}.btn.light{background:#edf4f8;color:var(--ink)}.btn:disabled{opacity:.3;cursor:not-allowed;transform:none}.counter{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:700}.quiz{display:grid;gap:12px;margin-top:18px}.choice{border:1px solid #d9e6ed;background:white;border-radius:14px;padding:14px 17px;text-align:left;font:inherit;cursor:pointer;color:var(--ink);transition:.2s}.choice:hover{border-color:var(--blue);background:#f3f9fc}.choice.correct{border-color:#4eae8e;background:#eaf7f1}.choice.wrong{border-color:#e39a8f;background:#fff1ef}.feedback{min-height:28px;margin-top:12px;font-weight:700}.flash{cursor:pointer;min-height:150px;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#eaf4fa,#eaf7f3);border-radius:20px;padding:24px;border:1px solid #dcebf0}.flash strong{font-size:clamp(1.4rem,3vw,2.2rem)}.flash small{display:block;color:var(--muted);margin-top:10px}.dots{display:flex;gap:7px}.dot{width:7px;height:7px;border-radius:50%;background:#c7d8e2}.dot.on{background:var(--blue);width:22px;border-radius:8px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.slide{padding:28px 22px}.top{padding:0 20px}.controls{padding:0 18px}.top small{display:none}}
+:root{--navy:#17324d;--blue:#397fb5;--sky:#eaf5fb;--mint:#eaf7f1;--green:#398b72;--yellow:#f5d879;--ink:#20384c;--muted:#62788a;--paper:#f6f9fb}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}.app{height:100svh;display:flex;flex-direction:column}.top{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:#fff;border-bottom:1px solid #e1eaf0;font-size:13px;font-weight:800;letter-spacing:.08em}.top b{color:var(--blue)}.progress{height:4px;background:#e4edf2}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),#70c6a8);transition:width .4s}.stage{position:relative;flex:1;overflow:hidden}.slide{display:none;position:absolute;inset:0;overflow:auto;padding:clamp(24px,5vw,68px) clamp(22px,9vw,130px);animation:arrive .45s ease both}.slide.active{display:flex;flex-direction:column;justify-content:center}@keyframes arrive{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:900;margin-bottom:15px}h1{font-size:clamp(42px,8vw,100px);line-height:.98;letter-spacing:-.06em;margin:0 0 22px;color:var(--navy)}h2{font-size:clamp(32px,5vw,62px);line-height:1.04;letter-spacing:-.045em;margin:0 0 18px;color:var(--navy)}h3{margin:0 0 9px;font-size:19px}.blue{color:var(--blue)}.lead{max-width:820px;font-size:clamp(17px,2vw,22px);line-height:1.65;color:var(--muted)}.pill{display:inline-block;padding:7px 12px;border-radius:30px;background:var(--sky);color:#326f9d;font-size:12px;font-weight:800;margin:4px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:20px}.card,.panel{background:white;border:1px solid #e0eaf0;border-radius:20px;padding:22px;box-shadow:0 8px 25px #1c45600b}.card p,.panel p{color:var(--muted);line-height:1.55;margin:7px 0 0}.num{font-size:11px;letter-spacing:.14em;color:#79a3bd;font-weight:900;margin-bottom:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:15px}.panel.sky{background:var(--sky)}.panel.mint{background:var(--mint)}.example{background:#f5f8fa;border-radius:12px;padding:13px 15px;line-height:1.6;margin-top:12px}.key{color:var(--green);font-weight:800}.list{line-height:1.9;color:var(--muted);padding-left:20px}.nav{height:70px;background:white;border-top:1px solid #e0eaf0;display:flex;align-items:center;justify-content:space-between;padding:0 5vw}.btn{border:0;border-radius:30px;padding:12px 19px;background:var(--navy);color:white;font-weight:800;cursor:pointer;font-size:14px}.btn.alt{background:#edf3f7;color:var(--navy)}.btn:disabled{opacity:.3;cursor:not-allowed}.count{font-size:13px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}.dots{display:flex;gap:5px}.dots i{width:6px;height:6px;border-radius:8px;background:#c9d8e1}.dots i.on{width:20px;background:var(--blue)}.quiz{display:grid;gap:10px;max-width:760px;margin-top:18px}.choice{background:white;border:1px solid #dce7ed;border-radius:13px;padding:14px 16px;text-align:left;color:var(--ink);font:inherit;cursor:pointer}.choice:hover{border-color:var(--blue);background:#f4f9fc}.choice.good{background:#eaf7f1;border-color:#66b496}.choice.bad{background:#fff0ee;border-color:#df988e}.feedback{min-height:52px;margin-top:13px;line-height:1.5;font-weight:700}.flash{max-width:700px;min-height:175px;border:1px solid #dce8ee;border-radius:22px;background:linear-gradient(135deg,var(--sky),var(--mint));display:grid;place-items:center;text-align:center;padding:25px;cursor:pointer;margin-top:20px}.flash strong{font-size:clamp(25px,4vw,42px);color:var(--navy)}.flash small{display:block;color:var(--muted);margin-top:10px}.actions{display:flex;gap:10px;margin-top:13px}.reflection{background:#fff;border-radius:20px;padding:23px;max-width:720px;border:1px solid #e0eaf0;margin-top:20px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}.slide{padding:25px 21px}.top{padding:0 18px}.nav{padding:0 15px}.dots{display:none}}
 </style>
 </head>
-<body>
-<div class="deck">
-<header class="top"><div class="brand">ENGLISH <span>10</span> / LEARNING DECK</div><small>GLOBAL SUCCESS · UNITS 3—5</small></header>
-<div class="progress"><div class="bar" id="bar"></div></div>
-<main class="stage">
-<section class="slide active">
-<div class="kicker">A little review, a lot of discovery</div><h1>ENGLISH<br><span class="accent">10</span> <span class="hero-mark">UNITS 3–5</span></h1>
-<p class="lead">An interactive journey through <b>Music</b>, <b>For a Better Community</b> and <b>Inventions</b> — vocabulary, useful language and quick challenges.</p>
-<div style="margin-top:30px"><span class="tag">VOCABULARY</span><span class="tag">GRAMMAR</span><span class="tag">QUIZ TIME</span></div>
-</section>
-<section class="slide">
-<div class="kicker">01 / The roadmap</div><h2>Three units.<br><span class="accent">Three big ideas.</span></h2>
-<div class="grid">
-<div class="card"><div class="number">UNIT 03</div><h3>Music</h3><p>Explore musical styles, performances and the people behind the songs.</p></div>
-<div class="card"><div class="number">UNIT 04</div><h3>For a Better Community</h3><p>Discover volunteer work and how small actions can help others.</p></div>
-<div class="card"><div class="number">UNIT 05</div><h3>Inventions</h3><p>Learn how useful devices and new ideas change everyday life.</p></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Unit 03 / Music</div><h2>Feel the <span class="accent">rhythm.</span></h2>
-<p class="lead">Music connects people, expresses emotions and brings energy to our lives.</p>
-<div class="grid">
-<div class="card"><div class="number">VOCAB 01</div><h3>musician</h3><p>A person who plays or writes music.</p><div class="example">My brother is a talented <b>musician</b>.</div></div>
-<div class="card"><div class="number">VOCAB 02</div><h3>instrument</h3><p>An object used to make music.</p><div class="example">The guitar is my favourite <b>instrument</b>.</div></div>
-<div class="card"><div class="number">VOCAB 03</div><h3>performance</h3><p>An act of presenting music to an audience.</p><div class="example">Her <b>performance</b> was amazing.</div></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Unit 03 / Language focus</div><h2>Join ideas.<br><span class="accent">Build better sentences.</span></h2>
-<div class="two">
-<div class="panel blue"><h3>Compound sentences</h3><p class="muted">Join two independent clauses with a coordinating conjunction.</p><span class="tag">and</span><span class="tag">but</span><span class="tag">or</span><span class="tag">so</span><span class="tag">yet</span><div class="example">I love pop music, <b>but</b> my sister prefers rock.</div></div>
-<div class="panel mint"><h3>To-infinitive & bare infinitive</h3><p class="muted">Some verbs are followed by <b>to + verb</b>; modal verbs are followed by the base verb.</p><div class="example">She wants <b>to become</b> a singer.<br>We can <b>sing</b> together.</div></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Unit 04 / For a Better Community</div><h2>Make a difference.<br><span class="accent">Start small.</span></h2>
-<p class="lead">Volunteering means giving time and effort to help people without expecting payment.</p>
-<div class="grid">
-<div class="card"><div class="number">VOCAB 01</div><h3>volunteer</h3><p>A person who freely offers to help.</p><div class="example">I volunteer at a local library.</div></div>
-<div class="card"><div class="number">VOCAB 02</div><h3>donate</h3><p>To give money or things to people in need.</p><div class="example">They donate books to children.</div></div>
-<div class="card"><div class="number">VOCAB 03</div><h3>charity</h3><p>An organisation that helps people in need.</p><div class="example">Our school held a charity event.</div></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Unit 04 / Useful language</div><h2>Talk about <span class="accent">helping out.</span></h2>
-<div class="two">
-<div class="panel blue"><h3>Useful expressions</h3><ul><li>raise money for a cause</li><li>help disadvantaged people</li><li>clean up the neighbourhood</li><li>take part in a campaign</li><li>make a positive difference</li></ul></div>
-<div class="panel mint"><h3>Make an invitation</h3><div class="example"><b>Would you like to</b> join our clean-up day?</div><div class="example"><b>Why don't we</b> donate old books?</div><div class="example"><b>Let's</b> help at the community centre!</div></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Unit 05 / Inventions</div><h2>Ideas that <span class="accent">change life.</span></h2>
-<p class="lead">Inventions help us communicate, learn, travel and solve everyday problems.</p>
-<div class="grid">
-<div class="card"><div class="number">VOCAB 01</div><h3>device</h3><p>A piece of equipment made for a purpose.</p><div class="example">A smartphone is a useful device.</div></div>
-<div class="card"><div class="number">VOCAB 02</div><h3>portable</h3><p>Easy to carry or move.</p><div class="example">This speaker is small and portable.</div></div>
-<div class="card"><div class="number">VOCAB 03</div><h3>invent</h3><p>To design or create something new.</p><div class="example">Who invented the telephone?</div></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Unit 05 / Talk about inventions</div><h2>Explain what it <span class="accent">can do.</span></h2>
-<div class="two">
-<div class="panel blue"><h3>Functions & benefits</h3><ul><li>be used for + noun / V-ing</li><li>help + object + (to) verb</li><li>allow + object + to verb</li><li>make something easier / faster</li></ul></div>
-<div class="panel mint"><h3>Model description</h3><p class="muted">A smartphone is a portable device.</p><div class="example">It is used for <b>making calls</b> and <b>accessing the Internet</b>. It helps us <b>keep</b> in touch with friends and family.</div></div>
-</div>
-</section>
-<section class="slide">
-<div class="kicker">Quick review / Flashcards</div><h2>Flip & <span class="accent">remember.</span></h2>
-<p class="lead">Tap the card to reveal the meaning. Try to answer before you flip!</p>
-<div class="flash" id="flash" role="button" tabindex="0" aria-label="Flip flashcard"><div><strong id="term">musician</strong><small id="meaning">Tap to reveal meaning ↗</small></div></div>
-<div style="display:flex;gap:10px;margin-top:16px"><button class="btn light" id="prevCard">← Previous</button><button class="btn" id="nextCard">Next card →</button></div>
-</section>
-<section class="slide">
-<div class="kicker">Challenge / 01</div><h2>Choose the <span class="accent">best answer.</span></h2>
-<p class="lead" id="question">She wants ___ a famous singer.</p>
-<div class="quiz" id="choices"></div><div class="feedback" id="feedback" aria-live="polite"></div>
-</section>
-<section class="slide">
-<div class="kicker">Challenge / 02</div><h2>One more <span class="accent">round!</span></h2>
-<p class="lead" id="question2">We should ___ old clothes to people in need.</p>
-<div class="quiz" id="choices2"></div><div class="feedback" id="feedback2" aria-live="polite"></div>
-</section>
-<section class="slide">
-<div class="kicker">Challenge / 03</div><h2>Final <span class="accent">question.</span></h2>
-<p class="lead" id="question3">A portable device is...</p>
-<div class="quiz" id="choices3"></div><div class="feedback" id="feedback3" aria-live="polite"></div>
-</section>
-<section class="slide">
-<div class="kicker">Wrap-up</div><h2>Keep learning.<br><span class="accent">Keep making an impact.</span></h2>
-<p class="lead">Music brings us together. Volunteering makes our community stronger. Inventions open new possibilities.</p>
-<div class="card" style="margin-top:24px;max-width:700px"><h3>Reflection</h3><p>Which unit did you enjoy most? What new word or idea will you remember?</p></div>
-<p class="muted" style="margin-top:28px">END OF PRESENTATION · ENGLISH 10 · GLOBAL SUCCESS</p>
-</section>
+<body><div class="app">
+<header class="top"><div>ENGLISH <b>10</b> · LEARNING DECK</div><div>GLOBAL SUCCESS · UNITS 3–5</div></header>
+<div class="progress"><span id="progress"></span></div><main class="stage">
+<section class="slide active"><div class="eyebrow">Interactive lesson · Review & practise</div><h1>ENGLISH 10<br><span class="blue">UNITS 3–5</span></h1><p class="lead">MUSIC · FOR A BETTER COMMUNITY · INVENTIONS</p><p class="lead">Cùng ôn từ vựng, ngữ pháp và luyện tập qua flashcards, câu hỏi tương tác.</p><div><span class="pill">VOCABULARY</span><span class="pill">GRAMMAR</span><span class="pill">INTERACTIVE QUIZ</span></div></section>
+<section class="slide"><div class="eyebrow">01 · Overview</div><h2>Three units, <span class="blue">three themes.</span></h2><div class="grid"><article class="card"><div class="num">UNIT 03</div><h3>Music</h3><p>Music, musical instruments, performances and people who create music.</p></article><article class="card"><div class="num">UNIT 04</div><h3>For a Better Community</h3><p>Volunteering, helping disadvantaged people and improving our community.</p></article><article class="card"><div class="num">UNIT 05</div><h3>Inventions</h3><p>Useful inventions, modern devices and how they make our lives easier.</p></article></div></section>
+<section class="slide"><div class="eyebrow">Unit 3 · Music · Vocabulary</div><h2>Music is everywhere.</h2><div class="grid"><article class="card"><div class="num">01</div><h3>audition</h3><p>a short performance to show that you are suitable for a role or job</p><div class="example">She has an <b>audition</b> for the music show.</div></article><article class="card"><div class="num">02</div><h3>contestant</h3><p>a person who takes part in a competition</p><div class="example">Each <b>contestant</b> sings one song.</div></article><article class="card"><div class="num">03</div><h3> музык? </h3><p>musician: a person who plays or writes music</p><div class="example">My sister is a talented <b>musician</b>.</div></article></div><div class="two"><div class="panel sky"><h3>More useful words</h3><p>talent · judge · fan · idol · launch · single · clip</p></div><div class="panel mint"><h3>Useful collocations</h3><p>musical instrument · live performance · music show · famous singer</p></div></div></section>
+<section class="slide"><div class="eyebrow">Unit 3 · Grammar</div><h2>To-infinitive & bare infinitive</h2><div class="two"><div class="panel sky"><h3>To-infinitive</h3><p>to + base verb. It follows some verbs such as want, decide, hope, plan, agree.</p><div class="example">She wants <span class="key">to become</span> a singer.</div><div class="example">They decided <span class="key">to join</span> the contest.</div></div><div class="panel mint"><h3>Bare infinitive</h3><p>base verb without “to”. It follows modal verbs and some verbs such as let and make.</p><div class="example">We can <span class="key">sing</span> together.</div><div class="example">The song made me <span class="key">smile</span>.</div></div></div><p class="lead">Remember: want <b>to do</b> · can <b>do</b> · make someone <b>do</b>.</p></section>
+<section class="slide"><div class="eyebrow">Unit 4 · For a Better Community · Vocabulary</div><h2>Small acts, <span class="blue">big impact.</span></h2><div class="grid"><article class="card"><div class="num">01</div><h3>volunteer</h3><p>a person who freely offers to help others</p><div class="example">I volunteer at a local shelter.</div></article><article class="card"><div class="num">02</div><h3>disadvantaged</h3><p>not having the things that people need in life</p><div class="example">We support disadvantaged children.</div></article><article class="card"><div class="num">03</div><h3>donate</h3><p>to give money, food or things to help others</p><div class="example">They donate books to the library.</div></article></div><div class="two"><div class="panel sky"><h3>Other key words</h3><p>charity · community · public · benefit · remote area · orphanage</p></div><div class="panel mint"><h3>Common phrases</h3><p>raise money · do volunteer work · help people in need · clean up the area</p></div></div></section>
+<section class="slide"><div class="eyebrow">Unit 4 · Grammar</div><h2>Past simple vs present perfect</h2><div class="two"><div class="panel sky"><h3>Past simple</h3><p>Completed action at a definite time in the past.</p><div class="example">We <span class="key">visited</span> the nursing home <b>last Sunday</b>.</div><p>Signal words: yesterday, last week, in 2024, two days ago.</p></div><div class="panel mint"><h3>Present perfect</h3><p>Past action connected to the present; experience or result.</p><div class="example">We <span class="key">have visited</span> the nursing home several times.</div><p>Signal words: ever, never, already, yet, since, for.</p></div></div><div class="example"><b>Compare:</b> I <b>joined</b> the club in September. / I <b>have joined</b> two volunteer projects so far.</div></section>
+<section class="slide"><div class="eyebrow">Unit 5 · Inventions · Vocabulary</div><h2>Inventions around us.</h2><div class="grid"><article class="card"><div class="num">01</div><h3>portable</h3><p>easy to carry or move</p><div class="example">A tablet is a portable device.</div></article><article class="card"><div class="num">02</div><h3>economical</h3><p>giving good value or not costing much to use</p><div class="example">This machine is economical.</div></article><article class="card"><div class="num">03</div><h3>user-friendly</h3><p>easy for people to use</p><div class="example">The app has a user-friendly design.</div></article></div><div class="two"><div class="panel sky"><h3>Devices</h3><p>smartphone · laptop · e-book reader · digital camera · earbuds</p></div><div class="panel mint"><h3>Parts & features</h3><p> touchscreen · voice recognition · screen · battery · application</p></div></div></section>
+<section class="slide"><div class="eyebrow">Unit 5 · Grammar</div><h2>The passive voice.</h2><div class="panel sky"><h3>Form</h3><p><b>Subject + be + past participle (V3)</b></p><div class="example">Active: People <b>use</b> smartphones every day.<br>Passive: Smartphones <span class="key">are used</span> every day.</div></div><div class="two"><div class="panel"><h3>Present simple passive</h3><p>am / is / are + V3</p><div class="example">E-books <b>are read</b> on tablets.</div></div><div class="panel"><h3>Past simple passive</h3><p>was / were + V3</p><div class="example">The telephone <b>was invented</b> by Alexander Graham Bell.</div></div></div><p class="lead">Use the passive when the action or result is more important than who does it.</p></section>
+<section class="slide"><div class="eyebrow">Quick practice · Flashcards</div><h2>Flip to <span class="blue">remember.</span></h2><p class="lead">Đọc từ trước, thử đoán nghĩa rồi nhấn vào thẻ để lật.</p><div class="flash" id="flash" role="button" tabindex="0"><div><strong id="term">audition</strong><small id="meaning">Nhấn để xem nghĩa ↗</small></div></div><div class="actions"><button class="btn alt" id="backCard">← Previous</button><button class="btn" id="nextCard">Next card →</button></div></section>
+<section class="slide"><div class="eyebrow">Interactive quiz · Unit 3</div><h2>Choose the correct answer.</h2><p class="lead">She hopes ______ the music competition.</p><div class="quiz" id="q0"></div><div class="feedback" id="f0" aria-live="polite"></div></section>
+<section class="slide"><div class="eyebrow">Interactive quiz · Unit 4</div><h2>Which tense is correct?</h2><p class="lead">We ______ a charity event last weekend.</p><div class="quiz" id="q1"></div><div class="feedback" id="f1" aria-live="polite"></div></section>
+<section class="slide"><div class="eyebrow">Interactive quiz · Unit 4</div><h2>Try another one.</h2><p class="lead">I ______ three volunteer projects so far.</p><div class="quiz" id="q2"></div><div class="feedback" id="f2" aria-live="polite"></div></section>
+<section class="slide"><div class="eyebrow">Interactive quiz · Unit 5</div><h2>Find the passive sentence.</h2><p class="lead">Choose the correct passive form: “People use this app every day.”</p><div class="quiz" id="q3"></div><div class="feedback" id="f3" aria-live="polite"></div></section>
+<section class="slide"><div class="eyebrow">Interactive quiz · Mixed review</div><h2>Last question!</h2><p class="lead">Which word means “easy to carry”?</p><div class="quiz" id="q4"></div><div class="feedback" id="f4" aria-live="polite"></div></section>
+<section class="slide"><div class="eyebrow">Wrap-up · Reflection</div><h2>Learn it.<br><span class="blue">Use it. Share it.</span></h2><div class="reflection"><h3>Think about it</h3><p>01 · Which new word do you remember best?</p><p>02 · Can you give one example of the passive voice?</p><p>03 · What can you do to make your community better?</p></div><p class="lead">Thank you for learning with us! · ENGLISH 10 · GLOBAL SUCCESS</p></section>
 </main>
-<footer class="controls"><button class="btn light" id="prev" disabled>← Back</button><div style="display:flex;align-items:center;gap:14px"><div class="dots" id="dots"></div><span class="counter" id="counter">01 / 13</span></div><button class="btn" id="next">Next →</button></footer>
+<footer class="nav"><button class="btn alt" id="prev" disabled>← Back</button><div style="display:flex;align-items:center;gap:14px"><div class="dots" id="dots"></div><span class="count" id="count">01 / 15</span></div><button class="btn" id="next">Next →</button></footer>
 </div>
 <script>
-const slides=[...document.querySelectorAll('.slide')];let current=0;
-const bar=document.getElementById('bar'),counter=document.getElementById('counter'),prev=document.getElementById('prev'),next=document.getElementById('next'),dots=document.getElementById('dots');
-slides.forEach((_,i)=>{const d=document.createElement('i');d.className='dot'+(i===0?' on':'');dots.appendChild(d)});
-function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===current));bar.style.width=((current+1)/slides.length*100)+'%';counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');prev.disabled=current===0;next.disabled=current===slides.length-1;next.textContent=current===slides.length-1?'Finished':'Next →'}
-prev.onclick=()=>show(current-1);next.onclick=()=>show(current+1);
-document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
-const cards=[['musician','A person who plays or writes music.'],['instrument','An object used to make music.'],['volunteer','A person who freely offers to help.'],['donate','To give money or things to people in need.'],['charity','An organisation that helps people in need.'],['device','A piece of equipment made for a purpose.'],['portable','Easy to carry or move.'],['invent','To design or create something new.']];
-let ci=0,flipped=false;const flash=document.getElementById('flash');
-function drawCard(){document.getElementById('term').textContent=flipped?cards[ci][1]:cards[ci][0];document.getElementById('meaning').textContent=flipped?'Tap to see the word ↗':'Tap to reveal meaning ↗'}
-function flip(){flipped=!flipped;drawCard()}flash.onclick=flip;flash.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
-document.getElementById('prevCard').onclick=()=>{ci=(ci+cards.length-1)%cards.length;flipped=false;drawCard()};document.getElementById('nextCard').onclick=()=>{ci=(ci+1)%cards.length;flipped=false;drawCard()};
-const quizzes=[
-{q:'She wants ___ a famous singer.',a:['become','to become','becoming'],correct:1,why:'Want is followed by to + verb: wants to become.'},
-{q:'We should ___ old clothes to people in need.',a:['donate','to donate','donating'],correct:0,why:'After the modal verb should, use the base verb.'},
-{q:'A portable device is...',a:['easy to carry','very expensive','difficult to use'],correct:0,why:'Portable means easy to carry or move.'}
+const slides=[...document.querySelectorAll('.slide')],bar=document.getElementById('progress'),count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next'),dots=document.getElementById('dots');let index=0;
+slides.forEach((_,i)=>{let d=document.createElement('i');if(!i)d.className='on';dots.append(d)});
+function go(n){index=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===index));[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===index));bar.style.width=((index+1)/slides.length*100)+'%';count.textContent=String(index+1).padStart(2,'0')+' / '+slides.length;prev.disabled=index===0;next.disabled=index===slides.length-1;next.textContent=index===slides.length-1?'Finished':'Next →'}
+prev.onclick=()=>go(index-1);next.onclick=()=>go(index+1);document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(index+1);if(e.key==='ArrowLeft')go(index-1)});
+const words=[['audition','a short performance to show your ability'],['contestant','a person taking part in a competition'],['musician','a person who plays or writes music'],['volunteer','a person who freely offers to help'],['disadvantaged','not having the things people need'],['donate','to give something to help others'],['portable','easy to carry or move'],['economical','good value; not costly to use'],['user-friendly','easy for people to use'],['invention','a new device or process']];
+let wi=0,flipped=false;function draw(){document.getElementById('term').textContent=flipped?words[wi][1]:words[wi][0];document.getElementById('meaning').textContent=flipped?'Nhấn để xem lại từ ↗':'Nhấn để xem nghĩa ↗'}function flip(){flipped=!flipped;draw()}
+document.getElementById('flash').onclick=flip;document.getElementById('flash').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};document.getElementById('backCard').onclick=()=>{wi=(wi+words.length-1)%words.length;flipped=false;draw()};document.getElementById('nextCard').onclick=()=>{wi=(wi+1)%words.length;flipped=false;draw()};
+const quiz=[
+{a:['to win','win','winning'],c:0,e:'Hope is followed by to-infinitive: hope to win.'},
+{a:['organise','organised','have organised'],c:1,e:'“Last weekend” refers to a finished time in the past, so use past simple.'},
+{a:['have joined','joined','join'],c:0,e:'“So far” is commonly used with the present perfect.'},
+{a:['This app is used every day.','This app uses every day.','This app was use every day.'],c:0,e:'Present simple passive = am / is / are + past participle.'},
+{a:['economical','portable','user-friendly'],c:1,e:'Portable means easy to carry or move.'}
 ];
-quizzes.forEach((q,i)=>{const box=document.getElementById('choices'+(i===0?'':i+1)),feedback=document.getElementById('feedback'+(i===0?'':i+1));box.innerHTML='';q.a.forEach((a,j)=>{const b=document.createElement('button');b.className='choice';b.textContent=String.fromCharCode(65+j)+'. '+a;b.onclick=()=>{if(box.dataset.done)return;box.dataset.done='1';if(j===q.correct){b.classList.add('correct');feedback.textContent='✓ Correct! '+q.why;feedback.style.color='#277e69'}else{b.classList.add('wrong');box.children[q.correct].classList.add('correct');feedback.textContent='Not quite. Correct answer: '+q.a[q.correct]+'. '+q.why;feedback.style.color='#b45c50'}};box.appendChild(b)})});
-show(0);
-</script>
-</body></html>
+quiz.forEach((item,i)=>{let box=document.getElementById('q'+i),feedback=document.getElementById('f'+i);item.a.forEach((label,j)=>{let b=document.createElement('button');b.className='choice';b.textContent=String.fromCharCode(65+j)+'. '+label;b.onclick=()=>{if(box.dataset.answered)return;box.dataset.answered='1';if(j===item.c){b.classList.add('good');feedback.textContent='✓ Chính xác! '+item.e;feedback.style.color='#398b72'}else{b.classList.add('bad');box.children[item.c].classList.add('good');feedback.textContent='Chưa đúng. Đáp án: '+item.a[item.c]+'. '+item.e;feedback.style.color='#b45d53'}};box.append(b)})});go(0);
+</script></body></html>
