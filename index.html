@@ -78,12 +78,12 @@
 <div class="activity"><h3>02 · Unit 4</h3><p>She ______ in this charity project since 2023.</p><div class="choices" data-quiz="final2"><button class="choice" data-correct="false">A. volunteered</button><button class="choice" data-correct="true">B. has volunteered</button><button class="choice" data-correct="false">C. volunteers</button></div><div class="feedback" id="final2fb"></div></div>
 <div class="activity"><h3>03 · Unit 5</h3><p>Choose the correct past passive form.</p><div class="choices" data-quiz="final3"><button class="choice" data-correct="false">A. The device invents in 2001.</button><button class="choice" data-correct="false">B. The device is invented in 2001.</button><button class="choice" data-correct="true">C. The device was invented in 2001.</button></div><div class="feedback" id="final3fb"></div></div>
 </div>
-<div class="section"><div class="scorebox"><div><div style="opacity:.75;font-size:12px;font-weight:800">YOUR FINAL SCORE</div><b><span id="finalscore">0</span> / 15</b></div><div id="finalmessage">Cố gắng hoàn thành các hoạt động nhé!</div></div><div class="rowbtn"><button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</button><button class="btn secondary" onclick="location.reload()">Try again ↻</button></div></div>
+<div class="section"><div class="scorebox"><div><div style="opacity:.75;font-size:12px;font-weight:800">YOUR FINAL SCORE</div><b><span id="finalscore">0</span> / 13</b></div><div id="finalmessage">Cố gắng hoàn thành các hoạt động nhé!</div></div><div class="rowbtn"><button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</button><button class="btn secondary" onclick="location.reload()">Try again ↻</button></div></div>
 </section>
 <p class="foot">ENGLISH 10 · GLOBAL SUCCESS · UNITS 3–5 · Learn at your own pace</p>
 </main>
 <script>
-let points=0;const maxPoints=15,answered=new Set();
+let points=0;const maxPoints=13,answered=new Set();
 function updateScore(){document.getElementById('score').textContent=points;document.getElementById('finalscore').textContent=points;document.getElementById('progress').style.width=(points/maxPoints*100)+'%';document.getElementById('status').textContent=points===maxPoints?'Excellent! Bạn đã hoàn thành tất cả điểm thưởng.':points+' điểm đã đạt được';document.getElementById('finalmessage').textContent=points>=12?'Excellent work! Keep learning!':points>=7?'Good effort! Ôn lại phần bạn còn nhầm nhé.':'Bạn hãy tiếp tục thử sức nhé!'}
 document.getElementById('total').textContent=maxPoints;
 function award(id){if(!answered.has(id)){answered.add(id);points=Math.min(maxPoints,points+1);updateScore()}}
